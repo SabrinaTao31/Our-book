@@ -16,7 +16,7 @@ Le contenu de démonstration est une histoire fictive de complicité, pensée po
 
 Le bouton **Personnaliser** ouvre l’éditeur : couverture, couleur, titres, récits, dates, questions, propositions, réponses, indices et explications. On peut ajouter, supprimer et déplacer des chapitres, ajouter et remplacer des photos, des diaporama ou encore des musique ou des message vocaux , puis écrire au dos.
 
-Les modifications et la progression restent dans le navigateur de chaque visiteur. Elles ne modifient pas le site public ni les copies des autres visiteurs. Aucun compte ChatGPT ou autre connexion n’est nécessaire.
+Les modifications et la progression restent dans le navigateur de chaque visiteur. Elles ne modifient pas le site public ni les copies des autres visiteurs. autre connexion n’est nécessaire.
 
 - **Exporter le projet** : fichier JSON réimportable pour conserver ou reprendre une personnalisation.
 - **Exporter le livre HTML** : copie autonome du livre avec ses photographies intégrées, à transmettre ou héberger pour un client. Les images ajoutées par fichier sont intégrées ; les URL d’images externes fournies dans un JSON restent externes.
