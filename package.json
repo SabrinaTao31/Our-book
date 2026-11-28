@@ -1,0 +1,1 @@
+{"name":"my-book","private":true,"type":"module","version":"1.0.0","description":"Livre interactif personnalisable, par Sabrina Taouchichet","scripts":{"build":"node scripts/build.mjs","check":"node --check app.js && node --check config.js && node --check page-turn.js","test":"node --test tests/config.test.mjs"}}
