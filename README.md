@@ -9,12 +9,12 @@ Le contenu de démonstration est une histoire fictive de complicité, pensée po
 - Couverture fermée, pages courbées à saisir au coin, navigation tactile, souris et clavier.
 - Mise en page adaptée au téléphone et à la tablette ; les longs récits sont répartis sur plusieurs pages.
 - Énigmes à réponse libre, choix multiple ou classement ; possibilité de proposer un souvenir en accès direct.
-- Explication personnalisée après résolution, photos débloquées progressivement, album et verso des photographies.
+- Explication personnalisée après résolution, photos débloquées progressivement, album et verso des photographies, des diaporama ou encore des song.
 - Chapitres bonus facultatifs.
 
 ## Atelier sans code
 
-Le bouton **Personnaliser** ouvre l’éditeur : couverture, couleur, titres, récits, dates, questions, propositions, réponses, indices et explications. On peut ajouter, supprimer et déplacer des chapitres, ajouter et remplacer des photos, puis écrire au dos.
+Le bouton **Personnaliser** ouvre l’éditeur : couverture, couleur, titres, récits, dates, questions, propositions, réponses, indices et explications. On peut ajouter, supprimer et déplacer des chapitres, ajouter et remplacer des photos, des diaporama ou encore des musique ou des message vocaux , puis écrire au dos.
 
 Les modifications et la progression restent dans le navigateur de chaque visiteur. Elles ne modifient pas le site public ni les copies des autres visiteurs. Aucun compte ChatGPT ou autre connexion n’est nécessaire.
 
