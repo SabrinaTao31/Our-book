@@ -2,7 +2,7 @@
 
 Une démo de livre interactif personnalisable par **Sabrina Taouchichet** : un cadeau numérique qui se feuillette, raconte une histoire et révèle des souvenirs grâce à des énigmes.
 
-Le contenu de démonstration est une aventure spatiale fictive et humoristique. Aucun texte, enregistrement ou portrait privé du livre personnel d’origine n’est inclus.
+Le contenu de démonstration est une histoire fictive de complicité, pensée pour un couple ou deux amis. Aucun texte, enregistrement ou portrait privé du livre personnel d’origine n’est inclus.
 
 ## Expérience
 
